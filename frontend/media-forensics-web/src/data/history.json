@@ -1,0 +1,490 @@
+{
+  "records": [
+    {
+      "id": 1776361768993,
+      "request_id": "2ddc7120-0f33-4f94-bc0f-6a4a9514e4b6",
+      "media_type": "audio",
+      "verdict": "Likely AI",
+      "confidence": 0.9914235662928259,
+      "timestamp": "2026-04-16T17:49:28.980Z",
+      "raw": {
+        "media_type": "audio",
+        "verdict": "Likely AI",
+        "confidence": 0.9914235662928259,
+        "request_id": "2ddc7120-0f33-4f94-bc0f-6a4a9514e4b6",
+        "result": {
+          "request_id": "2ddc7120-0f33-4f94-bc0f-6a4a9514e4b6",
+          "media_type": "audio",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.9914235662928259,
+          "final_score": 0.9914235662928259,
+          "final_verdict": "Likely AI",
+          "confidence": 0.9914235662928259,
+          "uncertainty_score": 0.008576433707174091,
+          "processing_ms": 5244,
+          "cached": false
+        },
+        "timestamp": "2026-04-16T17:49:28.980Z"
+      }
+    },
+    {
+      "id": 1776361307499,
+      "request_id": "38403817-d9c2-4a65-b702-8087efa651be",
+      "media_type": "image",
+      "verdict": "Likely AI",
+      "confidence": 0.9999206066131592,
+      "timestamp": "2026-04-16T17:41:47.443Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely AI",
+        "confidence": 0.9999206066131592,
+        "request_id": "38403817-d9c2-4a65-b702-8087efa651be",
+        "result": {
+          "request_id": "38403817-d9c2-4a65-b702-8087efa651be",
+          "media_type": "image",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.9999206066131592,
+          "final_score": 0.9999206066131592,
+          "final_verdict": "Likely AI",
+          "confidence": 0.9999206066131592,
+          "uncertainty_score": 0.00007939338684082031,
+          "processing_ms": 5752,
+          "cached": false
+        },
+        "timestamp": "2026-04-16T17:41:47.443Z"
+      }
+    },
+    {
+      "id": 1775536535668,
+      "request_id": "ad58d633-4434-4a06-8199-982ac34c10d9",
+      "media_type": "audio",
+      "verdict": "Review Required",
+      "confidence": 0.7371317034638661,
+      "timestamp": "2026-04-07T04:35:35.654Z",
+      "raw": {
+        "media_type": "audio",
+        "verdict": "Review Required",
+        "confidence": 0.7371317034638661,
+        "request_id": "ad58d633-4434-4a06-8199-982ac34c10d9",
+        "result": {
+          "request_id": "ad58d633-4434-4a06-8199-982ac34c10d9",
+          "media_type": "audio",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.7371317034638661,
+          "final_score": 0.7371317034638661,
+          "final_verdict": "Review Required",
+          "confidence": 0.7371317034638661,
+          "uncertainty_score": 0.26286829653613386,
+          "processing_ms": 29799,
+          "cached": false
+        },
+        "timestamp": "2026-04-07T04:35:35.654Z"
+      }
+    },
+    {
+      "id": 1775536488937,
+      "request_id": "2fa0d72e-b61c-4a10-a3f8-ab1c8acbf4d2",
+      "media_type": "video",
+      "verdict": "Likely AI",
+      "confidence": 0.9974262654781342,
+      "timestamp": "2026-04-07T04:34:48.924Z",
+      "raw": {
+        "media_type": "video",
+        "verdict": "Likely AI",
+        "confidence": 0.9974262654781342,
+        "request_id": "2fa0d72e-b61c-4a10-a3f8-ab1c8acbf4d2",
+        "result": {
+          "request_id": "2fa0d72e-b61c-4a10-a3f8-ab1c8acbf4d2",
+          "media_type": "video",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.9974262654781342,
+          "final_score": 0.9974262654781342,
+          "final_verdict": "Likely AI",
+          "confidence": 0.9974262654781342,
+          "uncertainty_score": 0.0025737345218658225,
+          "processing_ms": 17654,
+          "cached": false
+        },
+        "timestamp": "2026-04-07T04:34:48.924Z"
+      }
+    },
+    {
+      "id": 1775536422744,
+      "request_id": "ccda1511-79b5-4f4a-8099-fccbb38751ee",
+      "media_type": "image",
+      "verdict": "Likely AI",
+      "confidence": 0.7136,
+      "timestamp": "2026-04-07T04:33:42.736Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely AI",
+        "confidence": 0.7136,
+        "request_id": "ccda1511-79b5-4f4a-8099-fccbb38751ee",
+        "result": {
+          "request_id": "ccda1511-79b5-4f4a-8099-fccbb38751ee",
+          "media_type": "image",
+          "source": "internal",
+          "mode_requested": "external",
+          "mode_used": "internal",
+          "analysis_engine": "Standard",
+          "fake_probability": 0.7136,
+          "final_score": 0.7136,
+          "final_verdict": "Likely AI",
+          "confidence": 0.7136,
+          "uncertainty_score": 0.2864,
+          "processing_ms": 34464,
+          "cached": false,
+          "fallback_applied": true
+        },
+        "timestamp": "2026-04-07T04:33:42.736Z"
+      }
+    },
+    {
+      "id": 1775536363550,
+      "request_id": "129b27e7-2aa5-487b-b7aa-b18bbde02d13",
+      "media_type": "image",
+      "verdict": "Likely AI",
+      "confidence": 0.8787970542907715,
+      "timestamp": "2026-04-07T04:32:43.540Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely AI",
+        "confidence": 0.8787970542907715,
+        "request_id": "129b27e7-2aa5-487b-b7aa-b18bbde02d13",
+        "result": {
+          "request_id": "129b27e7-2aa5-487b-b7aa-b18bbde02d13",
+          "media_type": "image",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.8787970542907715,
+          "final_score": 0.8787970542907715,
+          "final_verdict": "Likely AI",
+          "confidence": 0.8787970542907715,
+          "uncertainty_score": 0.12120294570922852,
+          "processing_ms": 12006,
+          "cached": false
+        },
+        "timestamp": "2026-04-07T04:32:43.540Z"
+      }
+    },
+    {
+      "id": 1774683185863,
+      "request_id": "a75817df-a28f-40ad-ac08-acb4716a9a5b",
+      "media_type": "audio",
+      "verdict": "Likely Real",
+      "confidence": 0.8155274367056129,
+      "timestamp": "2026-03-28T07:33:05.850Z",
+      "raw": {
+        "media_type": "audio",
+        "verdict": "Likely Real",
+        "confidence": 0.8155274367056129,
+        "request_id": "a75817df-a28f-40ad-ac08-acb4716a9a5b",
+        "result": {
+          "request_id": "a75817df-a28f-40ad-ac08-acb4716a9a5b",
+          "media_type": "audio",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.18447256329438713,
+          "final_score": 0.18447256329438713,
+          "final_verdict": "Likely Real",
+          "confidence": 0.8155274367056129,
+          "uncertainty_score": 0.1844725632943871,
+          "processing_ms": 3755,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:33:05.850Z"
+      }
+    },
+    {
+      "id": 1774683126620,
+      "request_id": "3dcd3e2d-6205-4597-9093-27f87a764474",
+      "media_type": "audio",
+      "verdict": "Likely AI",
+      "confidence": 0.9914235662928259,
+      "timestamp": "2026-03-28T07:32:06.610Z",
+      "raw": {
+        "media_type": "audio",
+        "verdict": "Likely AI",
+        "confidence": 0.9914235662928259,
+        "request_id": "3dcd3e2d-6205-4597-9093-27f87a764474",
+        "result": {
+          "request_id": "3dcd3e2d-6205-4597-9093-27f87a764474",
+          "media_type": "audio",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.9914235662928259,
+          "final_score": 0.9914235662928259,
+          "final_verdict": "Likely AI",
+          "confidence": 0.9914235662928259,
+          "uncertainty_score": 0.008576433707174091,
+          "processing_ms": 15009,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:32:06.610Z"
+      }
+    },
+    {
+      "id": 1774683088542,
+      "request_id": "2a76c2f9-3baf-4ff1-883e-b3f5d39d62a6",
+      "media_type": "image",
+      "verdict": "Likely AI",
+      "confidence": 0.9999972581863403,
+      "timestamp": "2026-03-28T07:31:28.530Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely AI",
+        "confidence": 0.9999972581863403,
+        "request_id": "2a76c2f9-3baf-4ff1-883e-b3f5d39d62a6",
+        "result": {
+          "request_id": "2a76c2f9-3baf-4ff1-883e-b3f5d39d62a6",
+          "media_type": "image",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.9999972581863403,
+          "final_score": 0.9999972581863403,
+          "final_verdict": "Likely AI",
+          "confidence": 0.9999972581863403,
+          "uncertainty_score": 0.0000027418136596679688,
+          "processing_ms": 8951,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:31:28.530Z"
+      }
+    },
+    {
+      "id": 1774683032772,
+      "request_id": "1dfcb245-2618-4f45-841d-4dd0751a4203",
+      "media_type": "image",
+      "verdict": "Likely Real",
+      "confidence": 0.9940140433609486,
+      "timestamp": "2026-03-28T07:30:32.763Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely Real",
+        "confidence": 0.9940140433609486,
+        "request_id": "1dfcb245-2618-4f45-841d-4dd0751a4203",
+        "result": {
+          "request_id": "1dfcb245-2618-4f45-841d-4dd0751a4203",
+          "media_type": "image",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.005985956639051437,
+          "final_score": 0.005985956639051437,
+          "final_verdict": "Likely Real",
+          "confidence": 0.9940140433609486,
+          "uncertainty_score": 0.005985956639051437,
+          "processing_ms": 47534,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:30:32.763Z"
+      }
+    },
+    {
+      "id": 1774682975287,
+      "request_id": "24468952-e015-4169-8560-e44226c50aec",
+      "media_type": "video",
+      "verdict": "Likely Real",
+      "confidence": 1,
+      "timestamp": "2026-03-28T07:29:35.174Z",
+      "raw": {
+        "media_type": "video",
+        "verdict": "Likely Real",
+        "confidence": 1,
+        "request_id": "24468952-e015-4169-8560-e44226c50aec",
+        "result": {
+          "request_id": "24468952-e015-4169-8560-e44226c50aec",
+          "media_type": "video",
+          "source": "internal",
+          "mode_requested": "external",
+          "mode_used": "internal",
+          "analysis_engine": "Standard",
+          "fake_probability": 0,
+          "final_score": 0,
+          "final_verdict": "Likely Real",
+          "confidence": 1,
+          "uncertainty_score": 0,
+          "processing_ms": 172432,
+          "cached": false,
+          "fallback_applied": true
+        },
+        "timestamp": "2026-03-28T07:29:35.174Z"
+      }
+    },
+    {
+      "id": 1774682021137,
+      "request_id": "6cb131d9-42cb-42c7-86ae-9c3759e49ad8",
+      "media_type": "video",
+      "verdict": "Review Required",
+      "confidence": 0.7190723013438658,
+      "timestamp": "2026-03-28T07:13:41.123Z",
+      "raw": {
+        "media_type": "video",
+        "verdict": "Review Required",
+        "confidence": 0.7190723013438658,
+        "request_id": "6cb131d9-42cb-42c7-86ae-9c3759e49ad8",
+        "result": {
+          "request_id": "6cb131d9-42cb-42c7-86ae-9c3759e49ad8",
+          "media_type": "video",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.28092769865613426,
+          "final_score": 0.28092769865613426,
+          "final_verdict": "Review Required",
+          "confidence": 0.7190723013438658,
+          "uncertainty_score": 0.2809276986561342,
+          "processing_ms": 35931,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:13:41.123Z"
+      }
+    },
+    {
+      "id": 1774681950213,
+      "request_id": "b1ee424f-7a46-474a-bf7c-f42590a54ed4",
+      "media_type": "image",
+      "verdict": "Likely Real",
+      "confidence": 0.9991684535634704,
+      "timestamp": "2026-03-28T07:12:30.200Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely Real",
+        "confidence": 0.9991684535634704,
+        "request_id": "b1ee424f-7a46-474a-bf7c-f42590a54ed4",
+        "result": {
+          "request_id": "b1ee424f-7a46-474a-bf7c-f42590a54ed4",
+          "media_type": "image",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.0008315464365296066,
+          "final_score": 0.0008315464365296066,
+          "final_verdict": "Likely Real",
+          "confidence": 0.9991684535634704,
+          "uncertainty_score": 0.0008315464365296066,
+          "processing_ms": 8814,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:12:30.200Z"
+      }
+    },
+    {
+      "id": 1774681913293,
+      "request_id": "4d5c29d6-0779-4ac7-ab6d-9db4f0f77780",
+      "media_type": "image",
+      "verdict": "Likely Real",
+      "confidence": 0.9997360522102099,
+      "timestamp": "2026-03-28T07:11:53.218Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely Real",
+        "confidence": 0.9997360522102099,
+        "request_id": "4d5c29d6-0779-4ac7-ab6d-9db4f0f77780",
+        "result": {
+          "request_id": "4d5c29d6-0779-4ac7-ab6d-9db4f0f77780",
+          "media_type": "image",
+          "source": "external",
+          "mode_requested": "external",
+          "mode_used": "external",
+          "analysis_engine": "Enhanced",
+          "fake_probability": 0.0002639477897901088,
+          "final_score": 0.0002639477897901088,
+          "final_verdict": "Likely Real",
+          "confidence": 0.9997360522102099,
+          "uncertainty_score": 0.0002639477897901088,
+          "processing_ms": 5765,
+          "cached": false
+        },
+        "timestamp": "2026-03-28T07:11:53.218Z"
+      }
+    },
+    {
+      "id": 1774611982404,
+      "request_id": "ima_00f0192af390",
+      "media_type": "image",
+      "verdict": "Likely AI/Tampered",
+      "confidence": 0.0804,
+      "timestamp": "2026-03-27T11:46:22.398Z",
+      "raw": {
+        "media_type": "image",
+        "verdict": "Likely AI/Tampered",
+        "confidence": 0.0804,
+        "request_id": "ima_00f0192af390",
+        "result": {
+          "authenticity_score": 0.0804,
+          "verdict": "Likely AI/Tampered",
+          "ml_prediction": {
+            "label": "AI",
+            "confidence": 0.9803,
+            "model": "EfficientNet"
+          },
+          "forensic_signals": {
+            "c2pa": {
+              "c2pa_present": false,
+              "c2pa_verified": false,
+              "c2pa_score": 0.2,
+              "note": "No C2PA markers found (heuristic fallback)"
+            },
+            "exif_score": 0,
+            "steg_score": 0,
+            "prnu_score": 0.2921,
+            "exif_consistent": false,
+            "lsb_anomaly": true,
+            "dct_anomaly": true
+          },
+          "c2pa": {
+            "c2pa_present": false,
+            "c2pa_verified": false,
+            "c2pa_score": 0.2,
+            "note": "No C2PA markers found (heuristic fallback)"
+          },
+          "metadata": {
+            "exif_consistent": false,
+            "physics_violations": [
+              "No EXIF metadata found",
+              "No C2PA provenance marker found"
+            ],
+            "exif_score": 0
+          },
+          "steganography": {
+            "lsb_anomaly": true,
+            "dct_anomaly": true,
+            "steg_score": 0
+          },
+          "prnu": {
+            "noise_variance": 0.001156,
+            "spatial_correlation": -0.05431,
+            "prnu_score": 0.2921
+          },
+          "layer1_score": 0.113,
+          "processing_ms": 516
+        },
+        "timestamp": "2026-03-27T11:46:22.398Z"
+      }
+    }
+  ]
+}
